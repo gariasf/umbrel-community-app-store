@@ -4,7 +4,7 @@ name: Moments
 tagline: Keep the parts of videos you love, and loop them
 category: media
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@d3f999915af298c57b6dc7c3172d49623d859758/guillem-moments/icon.svg
-version: "0.9.0"
+version: "0.10.0"
 port: 3780
 description: >-
   Mark the start and end of a stretch of any video in Home, such as a movie or a
@@ -19,10 +19,12 @@ repo: https://github.com/gariasf/moments-app
 support: https://github.com/gariasf/moments-app
 gallery: []
 releaseNotes: >-
-  In the Trimmer, clear one edge or both from the panel, and type an edge's
-  time. The Source's video fits inside the window. The address keeps the
-  screen and the Moment playing, so a reload or Back returns to them. Digits
-  in titles, such as episode codes, read as digits.
+  Stats looks back on a year of watching: what you played most, in four
+  chapters, and the Moments you made. Re-trim a Moment from its Source, or
+  from its own file when the Source is gone. Share a Moment by link, with a
+  name, an expiry and view counts, and revoke it at any time. A playing
+  Moment keeps going with the screen locked, with lock-screen controls and
+  Picture in Picture.
 dependencies: []
 path: ""
 permissions:
