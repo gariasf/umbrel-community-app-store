@@ -4,7 +4,7 @@ name: Moments
 tagline: Keep the parts of videos you love, and loop them
 category: media
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@d3f999915af298c57b6dc7c3172d49623d859758/guillem-moments/icon.svg
-version: "0.10.2"
+version: "0.11.0"
 port: 3780
 description: >-
   Mark the start and end of a stretch of any video in Home, such as a movie or a
@@ -19,14 +19,13 @@ repo: https://github.com/gariasf/moments-app
 support: https://github.com/gariasf/moments-app
 gallery: []
 releaseNotes: >-
-  A re-trimmed Moment plays its new cut right away, not the old one the
-  browser kept. Switching tabs on a laptop no longer pauses or restarts a
-  playing Moment. Stats looks back on a year of watching: what you played
-  most, in four chapters, and the Moments you made. Re-trim a Moment from its
-  Source, or from its own file when the Source is gone. Share a Moment by
-  link, with a name, an expiry and view counts, and revoke it at any time. A
-  playing Moment keeps going with the screen locked, with lock-screen
-  controls and Picture in Picture.
+  Every request that fails now says so, in one plain line with no paths from
+  the server. Posters follow a re-trimmed Moment in the Queue, Stats and the
+  player. A reload while a Moment plays over a Re-trim comes back to that
+  Re-trim, and Re-trim from the player asks before leaving an uploaded
+  Source. Saving from a Source with no video is refused when you ask, not
+  later in the Queue. Pages on other sites can no longer change your
+  Library. Underneath, a large cleanup of the server and the app.
 dependencies: []
 path: ""
 permissions:
