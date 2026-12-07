@@ -1,0 +1,22 @@
+manifestVersion: 1
+id: guillem-evey
+name: evey
+tagline: The server behind evey's kitchen terminal
+category: utilities
+version: "182a7c0"
+port: 8023
+description: >-
+  Renders the frames for evey's kitchen terminal on the home network, and serves
+  the backoffice over Tailscale only. Opening it from the Umbrel's home screen
+  goes to the backoffice, so open it from a device with Tailscale on.
+developer: Guillem
+website: https://github.com/gariasf/evey
+submitter: Guillem
+submission: https://github.com/gariasf/umbrel-community-app-store
+repo: https://github.com/gariasf/evey
+support: https://github.com/gariasf/evey/issues
+gallery: []
+releaseNotes: ""
+dependencies:
+  - tailscale
+path: ""
