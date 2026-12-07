@@ -1,13 +1,13 @@
 services:
   server:
-    image: ghcr.io/gariasf/evey:182a7c04f58b4f958a669655ebc64c6afc89afb6@sha256:a557c5f8c1c7c449eae3d07ac8ad30ea9e667e2346bf5ae03863f93a2e8a8493
+    image: ghcr.io/gariasf/evey:c12a8f2578a7fd7ed1d2718b1d72324169b8eb26@sha256:be0844f8cca74474e8711722c573f3b7eecb6ef69836f59e93ce15e018cc725d
     network_mode: host
     init: true
     restart: on-failure
     environment:
       EVEY_LIVE_STORE_PATH: /app/data/live.sqlite
       EVEY_TERMINAL_ADDRESS: default-route
-      EVEY_BACKOFFICE_ADDRESS: tailscale0
-      EVEY_LAUNCH_PORT: "8023"
+      EVEY_BACKOFFICE_ADDRESS: 127.0.0.1
+      EVEY_BACKOFFICE_PORT: "8023"
     volumes:
       - ${APP_DATA_DIR}/data:/app/data
