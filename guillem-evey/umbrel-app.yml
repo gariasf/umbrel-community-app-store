@@ -3,11 +3,10 @@ id: guillem-evey
 name: evey
 tagline: The server behind evey's kitchen terminal
 category: utilities
-version: "c12a8f2"
+version: "dc2a49e"
 port: 8023
 description: >-
-  Renders the frames for evey's kitchen terminal on the home network. Opening it
-  from the Umbrel's home screen opens the backoffice, from any device at home.
+  Renders the frames for evey's kitchen terminal on the home network. Opening it from the Umbrel's home screen opens the backoffice, from any device at home.
 developer: Guillem
 website: https://github.com/gariasf/evey
 submitter: Guillem
@@ -16,7 +15,6 @@ repo: https://github.com/gariasf/evey
 support: https://github.com/gariasf/evey/issues
 gallery: []
 releaseNotes: >-
-  The backoffice opens on the home Wi-Fi, from the Umbrel's home screen, with no
-  Tailscale needed.
+  Press finished, froze it and thawed on the terminal (#131)
 dependencies: []
 path: ""
