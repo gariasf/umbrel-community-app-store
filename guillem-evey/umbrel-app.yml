@@ -3,7 +3,7 @@ id: guillem-evey
 name: evey
 tagline: The server behind evey's kitchen terminal
 category: utilities
-version: "35f167d"
+version: "ea9be8c"
 port: 8023
 description: >-
   Renders the frames for evey's kitchen terminal on the home network. Opening it from the Umbrel's home screen opens the backoffice, from any device at home.
@@ -15,6 +15,6 @@ repo: https://github.com/gariasf/evey
 support: https://github.com/gariasf/evey/issues
 gallery: []
 releaseNotes: >-
-  Gloss marked words on the step screen from the vocabulary (#144)
+  Mark a word known from its gloss (#145)
 dependencies: []
 path: ""
