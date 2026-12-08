@@ -4,7 +4,7 @@ name: evey
 tagline: The server behind evey's kitchen terminal
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@8c6a77d0d0f98ce8343d9ff7f20d1eb1b7c4766d/guillem-evey/icon.svg
 category: utilities
-version: "d1b87bf"
+version: "b4f7846"
 port: 8023
 description: >-
   Renders the frames for evey's kitchen terminal on the home network. Opening it from the Umbrel's home screen opens the backoffice, from any device at home.
@@ -16,6 +16,6 @@ repo: https://github.com/gariasf/evey
 support: https://github.com/gariasf/evey/issues
 gallery: []
 releaseNotes: >-
-  Measure every corpus step's type size with one command (#155)
+  Sleep through long waits and between sessions (#157)
 dependencies: []
 path: ""
