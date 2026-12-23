@@ -4,7 +4,7 @@ name: Moments
 tagline: Keep the parts of videos you love, and loop them
 category: media
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@d3f999915af298c57b6dc7c3172d49623d859758/guillem-moments/icon.svg
-version: "0.11.0"
+version: "0.12.0"
 port: 3780
 description: >-
   Mark the start and end of a stretch of any video in Home, such as a movie or a
@@ -19,13 +19,11 @@ repo: https://github.com/gariasf/moments-app
 support: https://github.com/gariasf/moments-app
 gallery: []
 releaseNotes: >-
-  Every request that fails now says so, in one plain line with no paths from
-  the server. Posters follow a re-trimmed Moment in the Queue, Stats and the
-  player. A reload while a Moment plays over a Re-trim comes back to that
-  Re-trim, and Re-trim from the player asks before leaving an uploaded
-  Source. Saving from a Source with no video is refused when you ask, not
-  later in the Queue. Pages on other sites can no longer change your
-  Library. Underneath, a large cleanup of the server and the app.
+  A new Share links screen lists every link you have shared, in one place.
+  If a link leaks, paste it there to find it and revoke it; the Moment stays
+  in your Library. Links whose Moment can no longer be read are listed too,
+  so they can be revoked as well. FFmpeg moves to Debian's security update,
+  7.1.6.
 dependencies: []
 path: ""
 permissions:
