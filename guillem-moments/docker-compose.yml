@@ -5,7 +5,7 @@ services:
       APP_PORT: 8080
 
   server:
-    image: ghcr.io/gariasf/moments:0.12.0@sha256:7fceacce28e914378211f3fd958e89d75804bd6b9b4182d8de88ee7aa17b6baf
+    image: ghcr.io/gariasf/moments:0.12.1@sha256:1f5c98f674946b0b94b71607318ae326088ea35e26f6f3cbf6d73769954e002b
     restart: on-failure
     user: "1000:1000"
     environment:
