@@ -1,6 +1,6 @@
 services:
   server:
-    image: ghcr.io/gariasf/evey:cdbf3915862b4831a94c683c7b50357e3a9cf6c7@sha256:98dc28946d28940bf2da5995feff43f2d9108bcf5ba0e4d6fa46244c88dbcc86
+    image: ghcr.io/gariasf/evey:5335e3162fa7737282bb05a5f567925aaa3878c5@sha256:70409a2482dd802c7ac11d96915c091355768abd3469b69f392f7338fd37b274
     network_mode: host
     init: true
     restart: on-failure
