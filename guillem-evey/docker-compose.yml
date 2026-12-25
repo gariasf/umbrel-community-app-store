@@ -9,5 +9,6 @@ services:
       EVEY_TERMINAL_ADDRESS: default-route
       EVEY_BACKOFFICE_ADDRESS: 127.0.0.1
       EVEY_BACKOFFICE_PORT: "8023"
+      EVEY_MCP_ADDRESS: default-route
     volumes:
       - ${APP_DATA_DIR}/data:/app/data
