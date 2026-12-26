@@ -4,15 +4,15 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.1.0"
+version: "0.1.1"
 tagline: Where your money stands today, and what is about to leave
-icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@main/guillem-phoenix/icon.svg
+icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
   A dashboard for one person in Spain. It shows how much there is, what is due before payday, whether this month's spending is unusual, and what is owed. It only reads, and cannot move money.
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "The first version."
+releaseNotes: "The icon now shows in the app store."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
