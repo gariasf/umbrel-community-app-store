@@ -5,7 +5,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: "ghcr.io/gariasf/phoenix:0.1.1@sha256:d16c89306bc7067bf1fd7a7239baf7ccb73b8036be838fdfeac62d66ba65abf4"
+    image: "ghcr.io/gariasf/phoenix:0.1.2@sha256:876746042febd5dcf19501e7e37de0b4f9d10c27e5c77db65c05ee53062d9530"
     restart: on-failure
     user: "1000:1000"
     read_only: true

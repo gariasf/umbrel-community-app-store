@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.1.1"
+version: "0.1.2"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "The icon now shows in the app store."
+releaseNotes: "Browsers now use only HTTPS at your address, and a page no longer meets the files of an earlier version after an update."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
