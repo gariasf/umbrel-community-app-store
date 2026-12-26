@@ -1,0 +1,21 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: guillem-phoenix_server_1
+      APP_PORT: 3000
+
+  server:
+    image: "ghcr.io/gariasf/phoenix:0.1.0@sha256:b6d69aaa1bc765eace0096f024ddef51177f281c6aaf860791ea425fb4e8d3ad"
+    restart: on-failure
+    user: "1000:1000"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      TZ: Europe/Madrid
+      PHOENIX_SETUP_CODE: ${APP_PASSWORD}
+      PHOENIX_SERVICE_URL: guillem-phoenix_server_1:3000
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
