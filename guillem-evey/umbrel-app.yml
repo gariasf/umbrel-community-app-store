@@ -4,7 +4,7 @@ name: evey
 tagline: The server behind evey's kitchen terminal
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@8c6a77d0d0f98ce8343d9ff7f20d1eb1b7c4766d/guillem-evey/icon.svg
 category: utilities
-version: "5396731"
+version: "943c059"
 port: 8023
 description: >-
   Renders the frames for evey's kitchen terminal on the home network. Opening it from the Umbrel's home screen opens the backoffice, from any device at home.
@@ -16,6 +16,6 @@ repo: https://github.com/gariasf/evey
 support: https://github.com/gariasf/evey/issues
 gallery: []
 releaseNotes: >-
-  Give the backoffice a tab icon (#290)
+  Let an ingredient be optional in a recipe (#291)
 dependencies: []
 path: ""
