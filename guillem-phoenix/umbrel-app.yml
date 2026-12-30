@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.3.0"
+version: "0.4.0"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "See what you spent this month, and how it compares with usual.\n\n- Home shows this month's spending as Everyday, Card and Bills. Open a line to see its categories, and a category to see its transactions\n- Once phoenix has enough complete months, Home says how far you are from usual by this day, and which category explains most of it\n- Debt and net worth say how they moved in a year, once phoenix knows both sides\n- Import the Excel file your bank offers for a card. You see what is new, already there and removed before you save\n- A card purchase and the payment that settles it count once, with or without a file\n- Two new categories: Car, and Education. Nothing you already filed changes\n\nUsual spending needs every account to be complete. After you add an account by hand or import a card, the comparison can disappear for some months. For an account added by hand, an earlier opening balance brings it back.\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
+releaseNotes: "Correct what phoenix remembers about payees and categories, and let Claude name the new ones.\n\n- Settings lists every payee phoenix remembers. Rename one, change its category, join two or forget one\n- Add, rename and remove categories\n- Optional: with your own key from Anthropic, Claude says who a new payment was to and picks a category. You are asked only when it is not sure\n- Without a key nothing is sent. With one, Claude gets the payment text without its digits and your list of categories, never an amount, a date or an account number. A name can still be in a text. Settings › Claude says what is held back\n- Settings says when Anthropic refuses the key, or when the credit or a limit is used up. It cannot tell every case, so look in the log if new payments stay unnamed\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
