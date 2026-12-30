@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.2.0"
+version: "0.3.0"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "Connect your banks, and see on Home what is about to leave.\n\n- Connect a bank through Enable Banking. Phoenix fetches its history, then syncs it three times a day or when you ask, and says when a bank needs you\n- Type, find and correct transactions\n- Name a payee once, and phoenix remembers it for every payment like that one\n- Transfers between your accounts, and card and loan payments, are matched\n- Phoenix finds payments that repeat and asks you to confirm them\n- Home shows what is due before your next salary, and the balance expected until then\n- \"phoenix check\", in the terminal of the app, compares each synced account with its bank without showing a balance\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
+releaseNotes: "See what you spent this month, and how it compares with usual.\n\n- Home shows this month's spending as Everyday, Card and Bills. Open a line to see its categories, and a category to see its transactions\n- Once phoenix has enough complete months, Home says how far you are from usual by this day, and which category explains most of it\n- Debt and net worth say how they moved in a year, once phoenix knows both sides\n- Import the Excel file your bank offers for a card. You see what is new, already there and removed before you save\n- A card purchase and the payment that settles it count once, with or without a file\n- Two new categories: Car, and Education. Nothing you already filed changes\n\nUsual spending needs every account to be complete. After you add an account by hand or import a card, the comparison can disappear for some months. For an account added by hand, an earlier opening balance brings it back.\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
