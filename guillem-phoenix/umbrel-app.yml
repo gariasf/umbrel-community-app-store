@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.5.0"
+version: "0.6.0"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "Type what a card's next payment will be, and download your data.\n\n- When your bank says what the card's next payment is, open that payment, press Change date or amount, and type the date and the amount. They hold for that payment only\n- Settings › Backup: download every transaction as a CSV file, for any spreadsheet\n- Settings › Backup: download a full copy, the file a restore needs. It is not encrypted, so keep it somewhere safe. Your bank key and the key for Claude are not in it\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
+releaseNotes: "Name your payments in two steps after connecting your first bank.\n\n- After the first bank, phoenix lists the payees you pay most often. Choose what each one is, and all its payments so far get that category\n- Then it shows the payments that seem to repeat, and you say which ones do\n- Two recurring payments that your bank describes in the same way are now told apart by their amounts\n\nIf your bank is already connected, you do not see the two steps. This update does not change how your data is stored, so you can go back to 0.5.0 without a copy."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
