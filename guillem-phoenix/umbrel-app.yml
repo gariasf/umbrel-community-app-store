@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.6.0"
+version: "0.6.1"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "Name your payments in two steps after connecting your first bank.\n\n- After the first bank, phoenix lists the payees you pay most often. Choose what each one is, and all its payments so far get that category\n- Then it shows the payments that seem to repeat, and you say which ones do\n- Two recurring payments that your bank describes in the same way are now told apart by their amounts\n\nIf your bank is already connected, you do not see the two steps. This update does not change how your data is stored, so you can go back to 0.5.0 without a copy."
+releaseNotes: "On an iPhone, the status bar keeps the page's colour while you scroll.\n\n- Panels no longer lose their top edge under the clock\n\nThis update does not change how your data is stored, so you can go back to 0.6.0 without a copy."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
