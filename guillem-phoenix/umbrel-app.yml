@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Phoenix
-version: "0.4.0"
+version: "0.5.0"
 tagline: Where your money stands today, and what is about to leave
 icon: https://cdn.jsdelivr.net/gh/gariasf/umbrel-community-app-store@master/guillem-phoenix/icon.svg
 description: >-
@@ -12,7 +12,7 @@ description: >-
 
 
   Phoenix opens at an address of your own, through a Cloudflare Tunnel. Open it here first: it says where the tunnel has to point. Then open your address. The setup code it asks for is the default password your Umbrel shows for phoenix.
-releaseNotes: "Correct what phoenix remembers about payees and categories, and let Claude name the new ones.\n\n- Settings lists every payee phoenix remembers. Rename one, change its category, join two or forget one\n- Add, rename and remove categories\n- Optional: with your own key from Anthropic, Claude says who a new payment was to and picks a category. You are asked only when it is not sure\n- Without a key nothing is sent. With one, Claude gets the payment text without its digits and your list of categories, never an amount, a date or an account number. A name can still be in a text. Settings › Claude says what is held back\n- Settings says when Anthropic refuses the key, or when the credit or a limit is used up. It cannot tell every case, so look in the log if new payments stay unnamed\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
+releaseNotes: "Type what a card's next payment will be, and download your data.\n\n- When your bank says what the card's next payment is, open that payment, press Change date or amount, and type the date and the amount. They hold for that payment only\n- Settings › Backup: download every transaction as a CSV file, for any spreadsheet\n- Settings › Backup: download a full copy, the file a restore needs. It is not encrypted, so keep it somewhere safe. Your bank key and the key for Claude are not in it\n\nPhoenix copies your data before this update. To go back to an earlier version you need that copy."
 developer: Guillem
 website: https://github.com/gariasf/phoenix
 dependencies: []
